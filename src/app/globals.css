@@ -1,42 +1,109 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 * {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+body {
+    background-color: #f3f4f6;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+@layer utilities {
+    /* =========================
+       HEADINGS
+    ========================== */
+    .h1 {
+        @apply text-2xl text-gray-800 font-medium; /* 36px - Título principal */
+    }
+    .h2 {
+        @apply text-[22px] font-semibold; /* 30px - Seções */
+    }
+    .h3 {
+        @apply text-2xl font-semibold; /* 24px - Subtítulos / Cards */
+    }
+    .h4 {
+        @apply text-xl font-medium; /* 20px - Formulários */
+    }
+    .h5 {
+        @apply text-lg font-medium; /* 18px - Labels importantes */
+    }
+    .h6 {
+        @apply text-base font-semibold; /* 16px - Pequenos destaques */
+    }
+
+    /* =========================
+       BODY TEXT
+    ========================== */
+    .body {
+        @apply text-base font-normal text-gray-800; /* 16px - Texto padrão */
+    }
+    .body-sm {
+        @apply text-sm font-normal text-gray-700; /* 14px - Texto secundário */
+    }
+    .caption {
+        @apply text-xs font-normal text-gray-500; /* 12px - Legendas */
+    }
+
+    /* =========================
+       NUMBERS & VALUES
+    ========================== */
+    .value-lg {
+        @apply text-2xl font-semibold text-gray-900; /* 24px - Valores principais */
+    }
+    .value-md {
+        @apply text-lg font-medium text-gray-800; /* 18px - Valores médios */
+    }
+    .value-sm {
+        @apply text-sm font-normal text-gray-700; /* 14px - Detalhes de transações */
+    }
+
+    /* =========================
+       BUTTONS
+    ========================== */
+    .btn-text {
+        @apply text-sm font-medium uppercase tracking-wide; /* 14px - Botões */
+    }
+
+    /* =========================
+       ICONS
+    ========================== */
+    .icon-sm {
+        @apply text-sm; /* 14px */
+    }
+    .icon-md {
+        @apply text-base; /* 16px */
+    }
+    .icon-lg {
+        @apply text-xl; /* 20px */
+    }
+
+    /*
+        COLORS
+    */
+    .pill-green {
+        @apply bg-pillGreenbg text-pillGreenText;
+    }
+    .pill-red {
+        @apply bg-pillRedbg text-pillRedText;
+    }
+    .pill-blue {
+        @apply bg-pillBluebg text-pillBlueText;
+    }
+    .pill-yellow {
+        @apply bg-pillYellowbg text-pillYellowText;
+    }
+    .pill-purple {
+        @apply bg-pillPurplebg text-pillPurpleText;
+    }
+
+    /*
+        CARDS
+    */
+    .card-info {
+        @apply w-[15.5625rem] h-[6.0625rem] shadow-[0_4px_6px_-1px_rgba(0,_0,_0,_0.1)];
+    }
 }
