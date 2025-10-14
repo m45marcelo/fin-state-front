@@ -3,7 +3,7 @@ import { AddTransactionContainer } from "./Card/AddTransactionCard/AddTransactio
 
 export const ActionsWrapper = () => {
     return (
-        <div className="w-full h-[414px] flex gap-[1.3125rem] justify-center">
+        <div className="w-full h-[420px] flex gap-[1.3125rem] justify-center">
             <AddTransactionContainer />
             <AddSubscriptionContainer />
         </div>

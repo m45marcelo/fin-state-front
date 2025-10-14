@@ -16,7 +16,7 @@ export const AddSubscriptionContainer = () => {
                 <CustomText className="text-indigo-600 text-xs font-semibold w-auto cursor-pointer">Ver mais</CustomText>
             </div>
             <AddSubscriptionList />
-            <CustomButton onClick={() => dispatch(openModal())} type="button" iconButton={MdAdd} title="Nova Assinatura" isPrimary stylesButton="text-[0.8125rem] w-full"/>
+            <CustomButton onClick={() => dispatch(openModal("addSubscription"))} type="button" iconButton={MdAdd} title="Nova Assinatura" isPrimary stylesButton="text-[0.8125rem] w-full bg-indigo-500  hover:bg-indigo-600"/>
         </div>
     )
 }

@@ -1,10 +1,15 @@
+"use client"
 import { CardModalAddSubscription } from "./CardModalAddSubscription";
+import { useAppDispatch } from "@/hooks";
+import { closeModal } from "@/store/slices/modalSlice";
+import { ModalBackground } from "../ModalBackground";
 
 export const ModalAddSubscriptionCard = () => {
+    const dispatch = useAppDispatch()
     return(
-        <div className="fixed inset-0 bg-gray-600 bg-opacity-50 flex justify-center items-center z-50">
-            <CardModalAddSubscription/>
-        </div>
+        <ModalBackground modalName="addSubscription">
+            <CardModalAddSubscription closeModal={()=> dispatch(closeModal())}/>
+        </ModalBackground>
     )
 }
 

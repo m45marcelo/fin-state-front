@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
-import { ButtonSelectAction } from "../Button/ButtonSelectAction";
-import { TitleCardH2 } from "../TextComponents/TittleCardH2";
+import { ButtonSelectAction } from "../../Button/ButtonSelectAction";
+import { TitleCardH2 } from "../../TextComponents/TittleCardH2";
 import { AddTransactionForm } from "./AddTransactionForm";
 import { ButtonsContainer } from "./ButtonsContainer";
 
@@ -19,7 +19,7 @@ export const AddTransactionContainer = () => {
         }
     };
     return (
-        <div className="bg-white flex flex-col p-[1.3125rem] w-full max-w-[21.25rem] h-[414px] shadow-[0_4px_6px_-1px_rgba(0,_0,_0,_0.1)] rounded-2xl">
+        <div className="bg-white flex flex-col p-[1.3125rem] w-full max-w-[21.25rem] h-full shadow-[0_4px_6px_-1px_rgba(0,_0,_0,_0.1)] rounded-2xl">
             <TitleCardH2 className="mb-4">Adicionar Transações</TitleCardH2>
             <ButtonsContainer>
                 <ButtonSelectAction
@@ -33,7 +33,10 @@ export const AddTransactionContainer = () => {
                     onClick={() => updateStateButton()}
                 />
             </ButtonsContainer>
-            <AddTransactionForm  stateButton1={stateButton1} stateButton2={stateButton2}/>
+            <AddTransactionForm
+                stateButton1={stateButton1}
+                stateButton2={stateButton2}
+            />
         </div>
     );
 };

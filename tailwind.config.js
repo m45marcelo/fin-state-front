@@ -1,10 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
     content: [
-        "./app/**/*.{js,ts,jsx,tsx,mdx}",
-        "./pages/**/*.{js,ts,jsx,tsx,mdx}",
-        "./components/**/*.{js,ts,jsx,tsx,mdx}",
-        "./src/**/*.{js,ts,jsx,tsx,mdx}",
+        './src/**/*.{ts,tsx}',
+        './src/app.globals.css',
     ],
     theme: {
         extend: {
@@ -24,6 +22,7 @@ module.exports = {
                 'pillYellowText': '#ca8a04',
                 'pillPurplebg': '#f3e8ff',
                 'pillPurpleText': '#8b5cf6',
+                'alert': '#eab308'
             },
             spacing: {
                 'sidebar-width': '14.0625rem',
@@ -33,7 +32,9 @@ module.exports = {
                 'xl': '1rem',
                 'full': '624.9375rem',
             },
-            
+            fontSize: {
+                'text-value-card': '1.4375rem'
+            }
         },
     },
     plugins: [],

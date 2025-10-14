@@ -12,6 +12,16 @@ body {
     background-color: #f3f4f6;
 }
 
+select {
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: url('/assets/icons/dropdown-arrow.svg');
+    background-position: right 0.5rem center;
+    background-repeat: no-repeat;
+    background-size: 1.3125rem 1.3125rem;
+    padding-right: 2.5rem;
+}
+
 @layer utilities {
     /* =========================
        HEADINGS
@@ -20,19 +30,7 @@ body {
         @apply text-2xl text-gray-800 font-medium; /* 36px - Título principal */
     }
     .h2 {
-        @apply text-[22px] font-semibold; /* 30px - Seções */
-    }
-    .h3 {
-        @apply text-2xl font-semibold; /* 24px - Subtítulos / Cards */
-    }
-    .h4 {
-        @apply text-xl font-medium; /* 20px - Formulários */
-    }
-    .h5 {
-        @apply text-lg font-medium; /* 18px - Labels importantes */
-    }
-    .h6 {
-        @apply text-base font-semibold; /* 16px - Pequenos destaques */
+        @apply text-gray-800 font-semibold; /* 30px - Seções */
     }
 
     /* =========================
@@ -81,28 +79,6 @@ body {
         @apply text-xl; /* 20px */
     }
 
-    /*
-        COLORS
-    */
-    .pill-green {
-        @apply bg-pillGreenbg text-pillGreenText;
-    }
-    .pill-red {
-        @apply bg-pillRedbg text-pillRedText;
-    }
-    .pill-blue {
-        @apply bg-pillBluebg text-pillBlueText;
-    }
-    .pill-yellow {
-        @apply bg-pillYellowbg text-pillYellowText;
-    }
-    .pill-purple {
-        @apply bg-pillPurplebg text-pillPurpleText;
-    }
-
-    /*
-        CARDS
-    */
     .card-info {
         @apply w-[15.5625rem] h-[6.0625rem] shadow-[0_4px_6px_-1px_rgba(0,_0,_0,_0.1)];
     }

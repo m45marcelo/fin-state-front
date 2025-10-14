@@ -1,0 +1,7 @@
+.btn_primary {
+    @apply flex justify-center items-center text-center text-white font-medium rounded-lg px-[0.875rem] h-[2.375rem];
+}
+
+.btn_secundary {
+    @apply flex justify-center items-center text-gray-700 bg-secondary font-medium rounded-lg  px-[1.25rem]  hover:bg-secondaryHover;
+}
